@@ -31,7 +31,6 @@ const timeline = [
     institute: "Islamic University, Kushtia",
     batch: "21st Batch",
     group: "Accounting & Information System",
-    gpa: "—",
     status: "Running",
     session: "2025-2026",
     color: "from-purple-500 to-pink-500",
@@ -39,9 +38,9 @@ const timeline = [
 ];
 
 const upcoming = [
-  { label: "PHD", status: "Coming", link: null, icon: FlaskConical },
-  { label: "Research Paper", status: "3", link: "/research-papers", icon: FileText },
-  { label: "Articles", status: "4", link: "/articles", icon: Newspaper },
+   { label: "Achivement", status: "Click Here", link: "/achievements", icon: FlaskConical },
+  { label: "Research Paper", status: "0", link: "/research-papers", icon: FileText },
+  { label: "Articles", status: "0", link: "/articles", icon: Newspaper },
   { label: "Profession", status: "Part-time Tuition", link: null, icon: FlaskConical },
 ];
 

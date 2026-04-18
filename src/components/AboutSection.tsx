@@ -41,7 +41,7 @@ const AboutSection = () => (
           <h3 className="text-xl font-display font-bold text-foreground mb-4">My Personal Journey</h3>
           <div className="space-y-3 text-sm text-muted-foreground leading-relaxed">
             <p>
-              I'm Md. Sojib Ahmed — a passionate web developer and Honours student at Islamic University, Kushtia,
+              I'm <a href="http://https://www.linkedin.com/in/md-sojib-ahmed-a63612393/" target="_blank" rel="noopener noreferrer" className="text-primary" title="linkedIn">Md. Sojib Ahmed</a> — a passionate web developer and Honours student at Islamic University, Kushtia,
               studying Accounting & Information Systems. My journey into technology started with curiosity and has evolved
               into a deep commitment to building meaningful digital experiences.
             </p>

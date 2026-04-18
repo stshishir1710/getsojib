@@ -11,34 +11,7 @@ const articles = [
     category: "Web Development",
     link: "#",
     image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=600&h=400&fit=crop",
-  },
-  {
-    title: "The Future of Accounting & Technology",
-    summary:
-      "How automation, artificial intelligence, and cloud computing are reshaping the accounting profession for the next generation of professionals.",
-    readTime: "6 min read",
-    category: "Accounting & Tech",
-    link: "#",
-    image: "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&h=400&fit=crop",
-  },
-  {
-    title: "Building Responsive Layouts with Tailwind CSS",
-    summary:
-      "A practical walkthrough on creating fluid, mobile-first responsive designs using Tailwind CSS utility classes and modern techniques.",
-    readTime: "5 min read",
-    category: "Web Development",
-    link: "#",
-    image: "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?w=600&h=400&fit=crop",
-  },
-  {
-    title: "Why Every Student Should Learn Web Development",
-    summary:
-      "Exploring the benefits of web development skills for students of all disciplines — from freelancing opportunities to career advantages.",
-    readTime: "4 min read",
-    category: "Career",
-    link: "#",
-    image: "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&h=400&fit=crop",
-  },
+  }
 ];
 
 const Articles = () => (
@@ -52,11 +25,11 @@ const Articles = () => (
           <span className="gradient-text">Articles</span>
         </h2>
         <p className="text-muted-foreground mt-3 max-w-lg mx-auto text-sm">
-          Thoughts, tutorials, and insights on web development, technology, and the future of accounting.
+          Thoughts, tutorials, and insights on web development, technology.
         </p>
       </AnimatedSection>
 
-      <div className="max-w-4xl mx-auto space-y-8">
+      {/* <div className="max-w-4xl mx-auto space-y-8">
         {articles.map((article, i) => (
           <AnimatedSection key={article.title} delay={i * 0.12} direction={i % 2 === 0 ? "left" : "right"}>
             <motion.a
@@ -106,8 +79,36 @@ const Articles = () => (
               </div>
             </motion.a>
           </AnimatedSection>
-        ))}
+        ))} */}
+      {/* </div> */}
+
+
+      {/* <<<<<<<<<< this is for empty page msg >>>>>>>>>>>> */}
+         <div className="w-full flex items-center justify-center py-32">
+
+      <div className="text-center max-w-2xl w-full">
+
+        <div className="text-7xl text-gray-200 mb-6 select-none">
+          📰
+        </div>
+
+        <h2 className="text-3xl font-light text-red-800 mb-3 tracking-wide">
+          Nothing to Read Yet
+        </h2>
+
+        <p className="text-white-500 text-base leading-relaxed max-w-md mx-auto">
+          This space is waiting for its first story. Once articles are published, 
+          they will appear here for you to explore.
+        </p>
+
+        <div className="mt-8 flex justify-center">
+          <div className="w-24 h-[1px] bg-gray-200"></div>
+        </div>
+
       </div>
+
+    </div>
+      {/* <<<<<<<<<< this is for empty page msg >>>>>>>>>>>> */}
     </div>
   </section>
 );

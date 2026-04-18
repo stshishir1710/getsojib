@@ -71,7 +71,7 @@ const Footer = () => {
 
         {/* Bottom */}
         <div className="mt-10 pt-6 border-t border-border/20 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-muted-foreground">© 2025 Sojib. All rights reserved.</p>
+          <p className="text-xs text-muted-foreground">© 2026 <a href="https://www.linkedin.com/in/md-sojib-ahmed-a63612393/" className="text-primary" title="Click to open">Sojib</a>. All rights reserved.</p>
           <div className="flex gap-4">
             {[
               { icon: Facebook, href: "https://www.facebook.com/sojibahmedshishir" },

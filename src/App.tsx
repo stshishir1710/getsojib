@@ -12,6 +12,7 @@ import Projects from "./pages/Projects";
 import ResearchPapers from "./pages/ResearchPapers";
 import Articles from "./pages/Articles";
 import NotFound from "./pages/NotFound";
+import Achivement from "./pages/Achivement";
 
 const queryClient = new QueryClient();
 
@@ -30,6 +31,7 @@ const App = () => (
             <Route path="/contact" element={<Contact />} />
             <Route path="/research-papers" element={<ResearchPapers />} />
             <Route path="/articles" element={<Articles />} />
+            <Route path="/achievements" element={<Achivement />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Layout>

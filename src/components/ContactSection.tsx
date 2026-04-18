@@ -21,9 +21,9 @@ const floatingContacts = [
   },
   {
     icon: ExternalLink,
-    label: "Fiverr",
-    value: "fiverr.com/sojib",
-    href: "https://www.fiverr.com/s/NNGaGBy",
+    label: "upwork",
+    value: "upwork.com/sojib",
+    href: "https://www.upwork.com/freelancers/~017a9ecd3dd8d804a3",
     color: "from-green-500 to-emerald-500",
   },
 ];

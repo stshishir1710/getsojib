@@ -2,38 +2,18 @@ import { motion } from "framer-motion";
 import { FileText, ExternalLink, Calendar, BookOpen } from "lucide-react";
 import AnimatedSection from "@/components/AnimatedSection";
 
-const papers = [
-  {
-    title: "Impact of Digital Accounting Systems on SMEs",
-    abstract:
-      "A comprehensive study analyzing how small and medium enterprises can leverage modern accounting information systems for sustainable growth and competitive advantage in the digital era.",
-    journal: "Journal of Accounting Research",
-    date: "2025",
-    tags: ["Accounting", "Digital Systems", "SME"],
-    link: "#",
-    image: "https://images.unsplash.com/photo-1456324504439-367cee3b3c32?w=600&h=400&fit=crop",
-  },
-  {
-    title: "Web Technologies in Financial Reporting",
-    abstract:
-      "Exploring the role of emerging web technologies in transforming financial reporting, transparency, and real-time data accessibility for stakeholders.",
-    journal: "International Journal of Finance & Tech",
-    date: "2025",
-    tags: ["FinTech", "Web", "Reporting"],
-    link: "#",
-    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=400&fit=crop",
-  },
-  {
-    title: "Cloud Computing in Modern Accounting Practices",
-    abstract:
-      "An analytical review of cloud-based accounting solutions and their impact on efficiency, data security, and accessibility in small businesses.",
-    journal: "Business & Technology Review",
-    date: "Coming Soon",
-    tags: ["Cloud", "Accounting", "Security"],
-    link: "#",
-    image: "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&h=400&fit=crop",
-  },
-];
+// const papers = [
+//   {
+//     title: "Impact of Digital Accounting Systems on SMEs",
+//     abstract:
+//       "A comprehensive study analyzing how small and medium enterprises can leverage modern accounting information systems for sustainable growth and competitive advantage in the digital era.",
+//     journal: "Journal of Accounting Research",
+//     date: "2025",
+//     tags: ["Accounting", "Digital Systems", "SME"],
+//     link: "#",
+//     image: "https://images.unsplash.com/photo-1456324504439-367cee3b3c32?w=600&h=400&fit=crop",
+//   }
+// ];
 
 const ResearchPapers = () => (
   <section className="relative z-10 py-24 min-h-screen">
@@ -50,7 +30,7 @@ const ResearchPapers = () => (
         </p>
       </AnimatedSection>
 
-      <div className="max-w-4xl mx-auto space-y-8">
+      {/* <div className="max-w-4xl mx-auto space-y-8">
         {papers.map((paper, i) => (
           <AnimatedSection key={paper.title} delay={i * 0.12} direction={i % 2 === 0 ? "left" : "right"}>
             <motion.a
@@ -107,8 +87,37 @@ const ResearchPapers = () => (
             </motion.a>
           </AnimatedSection>
         ))}
+      </div>*/}
+
+
+
+      {/* >>>>>>>>>>> this is for reacharch paper emty page msg >>>>>>>>>>>>>>>>> */}
+       <div className="w-full flex items-center justify-center py-28">
+
+      <div className="text-center max-w-xl w-full">
+
+        <div className="flex justify-center mb-6">
+          <div className="w-16 h-16 flex items-center justify-center rounded-full border border-gray-300 text-gray-400 text-2xl">
+            📄
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-medium text-red-800 mb-2 tracking-wide">
+          No Research Papers Found
+        </h2>
+
+        <div className="w-16 h-[2px] bg-gray-300 mx-auto mb-4"></div>
+
+        <p className="text-white-500 leading-relaxed text-sm px-6">
+          There are currently no research papers available in this section. 
+          Newly published papers will appear here once they are added to the archive.
+        </p>
+
       </div>
+
     </div>
+      {/* >>>>>>>>>>> this is for reacharch paper emty page msg >>>>>>>>>>>>>>>>> */}
+    </div> 
   </section>
 );
 
